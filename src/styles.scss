@@ -1,0 +1,16 @@
+// Bulma + Buefy with the original site's custom "purp" color, which generates
+// the .is-purp variants (buttons, checkboxes, ...) the components use.
+@import "bulma/sass/utilities/_all";
+
+$purp: #8c67ef;
+$purp-invert: findColorInvert($purp);
+
+$colors: mergeColorMaps(
+  $colors,
+  (
+    "purp": ($purp, $purp-invert),
+  )
+);
+
+@import "bulma/bulma.sass";
+@import "buefy/src/scss/buefy";
