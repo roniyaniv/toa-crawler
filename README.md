@@ -26,8 +26,7 @@ Icons load Font Awesome from a CDN, so they need an internet connection.
 - `src/data/encounterTables.js` – d100 encounter tables per terrain
 - `src/data/encounters.js` – encounter descriptions and sub-tables
 - `src/data/treasureDrops.js` – the shared Treasure Drops table
-- `reference/` – the archived original bundles and page, and a formatted copy of
-  the original ToA bundle (`toa.pretty.js`); not used by the app
+- `src/assets/tomb.png` – header image
 
 Built with Vite, Vue 2.7 and Buefy 0.9 (Bulma).
 
@@ -43,5 +42,6 @@ Built with Vite, Vue 2.7 and Buefy 0.9 (Bulma).
 ## Content note
 
 The encounter text is copied from *Tomb of Annihilation* (© Wizards of the
-Coast), and the original code has no license. Fine for personal use; sort out
-both before publishing this anywhere.
+Coast), and the original code has no license. If the header image is
+*Tomb of Annihilation* art, it belongs to Wizards of the Coast too. Fine for
+personal use; sort these out before publishing this anywhere.
