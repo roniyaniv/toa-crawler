@@ -8,16 +8,33 @@ afternoon and night, using the adventure's random encounter tables.
 Rebuilt from the original tool at sometabletoptools.com/ToA-Crawler (by
 [mjcadz](https://github.com/mjcadz)), recovered from a Wayback Machine capture.
 
-## Running
+Live site: https://roniyaniv.github.io/toa-crawler/
+
+## Running locally
 
 ```bash
 npm install
-npm run dev       # http://localhost:5173/
+npm run dev       # http://localhost:5173/toa-crawler/
 npm run build     # production build into dist/
-npm run preview   # serve dist/ at http://localhost:4173/
+npm run preview   # serve dist/ at http://localhost:4173/toa-crawler/
 ```
 
 Icons load Font Awesome from a CDN, so they need an internet connection.
+
+## Deployment
+
+Every push to `main` builds the site and publishes it to GitHub Pages, using
+`.github/workflows/deploy.yml`. Progress and errors appear in the repository's
+Actions tab. The repository's Settings > Pages > Source must be "GitHub Actions".
+
+To roll back, revert the bad commit and push; the site is then republished:
+
+```bash
+git revert <commit>
+git push
+```
+
+If the repository is renamed, update `base` in `vite.config.js` to match.
 
 ## Layout
 
@@ -43,5 +60,7 @@ Built with Vite, Vue 2.7 and Buefy 0.9 (Bulma).
 
 The encounter text is copied from *Tomb of Annihilation* (© Wizards of the
 Coast), and the original code has no license. If the header image is
-*Tomb of Annihilation* art, it belongs to Wizards of the Coast too. Fine for
-personal use; sort these out before publishing this anywhere.
+*Tomb of Annihilation* art, it belongs to Wizards of the Coast too. The site
+is published for personal, non-commercial use, without permission from the
+rights holders. A `noindex` tag asks search engines not to list it, but anyone
+with the address can open it.
